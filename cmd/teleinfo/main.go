@@ -335,7 +335,7 @@ func main() {
 	var durationchauffeau time.Duration = 3 * time.Hour
 	var chauffeeauopenedbycolor bool = false
 	var startchauffeaucolortime time.Time
-	var durationchauffeaucolor time.Duration = 1 * time.Hour
+	var durationchauffeaucolor time.Duration = 1*time.Hour + 15*time.Minute
 
 	lib.LoadGenericIni("config.ini")
 	lib.LoadTeleinfoIni("teleinfo.ini")
